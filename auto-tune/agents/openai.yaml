@@ -1,0 +1,7 @@
+interface:
+  display_name: "Auto-Tune"
+  short_description: "Hyperparameter tuning for ML experiments"
+  default_prompt: "Use $auto-tune to design a hyperparameter tuning plan for my machine learning experiment."
+
+policy:
+  allow_implicit_invocation: true
